@@ -1,0 +1,59 @@
+{
+  "title": "Kinematics Study Guide",
+  "subtitle": "Physics 101 · Unit 2 · Midterm on Friday, Oct 17",
+  "header": "Physics 101 · Kinematics",
+  "intro": [
+    {"type": "table", "header": ["Topic", "Exam weight", "Priority"], "widths": [3, 1.2, 1.2], "rows": [
+      ["Constant-acceleration equations", "~40%", "Must know"],
+      ["Free fall", "~30%", "Must know"],
+      ["Reading x–t and v–t graphs", "~30%", "Should know"]
+    ]}
+  ],
+  "schedule": [
+    {"when": "Mon Oct 13", "tasks": "Pretest. Read §1, answer its questions from memory, check key."},
+    {"when": "Tue Oct 14", "tasks": "Re-test yesterday's misses. Read §2, answer its questions."},
+    {"when": "Thu Oct 16", "tasks": "Mixed review, closed book. Re-test every miss. Skim the summary page."},
+    {"when": "Fri (exam)", "tasks": "Summary page only, 10 minutes."}
+  ],
+  "pretest": {"items": [
+    {"q": "A ball is dropped from rest. What is its velocity after 2 s?", "answer": "about 19.6 m/s downward", "explain": "v = gt = 9.8 × 2."},
+    {"q": "Can an object have zero velocity and nonzero acceleration? Example?", "answer": "Yes", "explain": "A ball at the top of its flight: v = 0, a = g."}
+  ]},
+  "sections": [
+    {"title": "Constant acceleration", "priority": "must", "blocks": [
+      "When acceleration <i>a</i> is constant, four equations link displacement, velocity and time.",
+      {"type": "callout", "kind": "definition", "text": "<b>Displacement</b> Δx = x<sub>f</sub> − x<sub>i</sub>: change in position, with sign. Not the same as distance."},
+      {"type": "callout", "kind": "formula", "text": "v = v<sub>0</sub> + at  ·  x = x<sub>0</sub> + v<sub>0</sub>t + ½at<super>2</super>  ·  v<super>2</super> = v<sub>0</sub><super>2</super> + 2aΔx"},
+      {"type": "flow", "steps": ["List knowns", "Pick equation", "Solve", "Check signs, units"], "labels": ["", "skip unneeded var", ""], "caption": "How to attack any kinematics problem"},
+      {"type": "worked", "problem": "A car goes from 10 m/s to 30 m/s in 5 s. How far does it travel?", "steps": ["a = (30 − 10)/5 = 4 m/s²", "Δx = v₀t + ½at² = 10·5 + ½·4·25", "Δx = 50 + 50 = 100 m"], "explain_prompt": "Why does v² = v₀² + 2aΔx give the same answer?"},
+      {"type": "faded", "problem": "A bike goes from 2 m/s to 8 m/s in 3 s. How far does it travel?", "steps": ["a = (8 − 2)/3 = 2 m/s²", "Δx = 2·3 + ½·2·9", "Δx = 6 + 9 = 15 m"], "hide_last": 2},
+      {"type": "callout", "kind": "mistake", "text": "Using g = +9.8 m/s² when you chose up as positive → sign error. If up is +, then a = −9.8 m/s²."},
+      {"type": "questions", "items": [
+        {"q": "Which equation do you use when time is not given?", "answer": "v² = v₀² + 2aΔx", "explain": "It is the only one without t."},
+        {"type": "cloze", "q": "If a = 0, then x = x<sub>0</sub> + ____.", "answer": "v t", "explain": "With no acceleration the ½at² term vanishes."},
+        {"type": "mc", "q": "A car brakes from 20 m/s at −5 m/s². Stopping time?", "choices": ["2 s", "4 s", "5 s", "100 s"], "answer": "B", "explain": "0 = 20 − 5t → t = 4 s. (C confuses a with t.)"}
+      ]}
+    ]},
+    {"title": "Free fall", "priority": "must", "new_page": false, "blocks": [
+      {"type": "recall", "rows": [
+        ["Acceleration of any freely falling object", "g ≈ 9.8 m/s² downward, regardless of mass"],
+        ["Velocity at the top of the flight", "0 (acceleration is still g)"],
+        ["Time up vs time down (same height)", "Equal"]
+      ]},
+      {"type": "questions", "items": [
+        {"q": "Why do a feather and a hammer fall together on the Moon but not on Earth?", "answer": "No air resistance on the Moon", "explain": "Gravity gives every mass the same acceleration; air drag is what differs on Earth."},
+        {"q": "A ball is thrown up at 15 m/s. How high does it go? Show your work.", "type": "long", "answer": "about 11.5 m", "explain": "0 = 15² − 2(9.8)h → h = 225/19.6."},
+        {"q": "Sketch v vs t for a ball thrown up and caught. What is the slope?", "type": "long", "lines": 4, "answer": "A straight line crossing zero at the top", "explain": "slope = −g everywhere."}
+      ]}
+    ]}
+  ],
+  "mixed_review": {"items": [
+    {"q": "A stone is dropped down a well and hits the water after 3 s. How deep is the well?", "answer": "about 44 m", "explain": "½ · 9.8 · 9; free fall + constant-acceleration equation."},
+    {"q": "Car A doubles its speed; how does its braking distance change (same a)?", "answer": "×4", "explain": "Δx = v²/2a."}
+  ]},
+  "cheat_sheet": {"title": "One-page summary", "blocks": [
+    {"type": "callout", "kind": "formula", "text": "v = v<sub>0</sub> + at<br/>x = x<sub>0</sub> + v<sub>0</sub>t + ½at<super>2</super><br/>v<super>2</super> = v<sub>0</sub><super>2</super> + 2aΔx"},
+    {"type": "bullets", "items": ["Pick a positive direction first; keep signs consistent.", "Free fall: a = −g if up is +.", "At the top: v = 0, a ≠ 0."]},
+    {"type": "table", "header": ["Missing variable", "Use"], "rows": [["x", "v = v₀ + at"], ["v", "x = x₀ + v₀t + ½at²"], ["t", "v² = v₀² + 2aΔx"]]}
+  ]}
+}
